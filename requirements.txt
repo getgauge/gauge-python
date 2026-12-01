@@ -7,16 +7,16 @@
 # Runtime (mirrors install_requires in setup.tmpl)
 redbaron==0.9.2
 debugpy==1.8.22
-grpcio==1.85.0
+grpcio==1.85.4
 protobuf==7.36.2
 
 # Build / codegen
-grpcio-tools==1.85.0
+grpcio-tools==1.85.4
 setuptools==84.2.1
 
 # Test
-coverage==7.17.0
-pyfakefs==6.2.0
+coverage==7.17.5
+pyfakefs==6.3.2
 
 # Publish
 twine==7.0.0
@@ -29,8 +29,8 @@ twine==7.0.0
 # =============================================================================
 appdirs==1.4.4
 baron==0.10.1
-certifi==2026.10.23
-charset-normalizer==3.5.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
 docutils==0.23
 id==1.6.1
 idna==3.20
@@ -38,11 +38,11 @@ jaraco.classes==3.4.0
 jaraco.context==6.1.2
 jaraco.functools==4.6.0
 keyring==25.7.0
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
 mdurl==0.1.2
 more-itertools==11.2.1
-nh3==0.3.7
-packaging==26.3
+nh3==0.3.8
+packaging==26.4
 Pygments==2.21.0
 readme_renderer==46.0
 requests==2.34.2
