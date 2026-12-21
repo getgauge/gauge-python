@@ -54,9 +54,9 @@ def _get_args(params, hook_or_step):
         args_length = len(inspect.getargspec(hook_or_step.impl).args)
     else:
         args_length = len(inspect.signature(hook_or_step.impl).parameters)
-    if args_length < 1:
-        return []
-    return (_params + params) if args_length > len(params) else params
+    if args_length - len(_params) < 1:
+        return _params
+    return _params + params
 
 def _add_exception(e, response, continue_on_failure):
     if os.getenv('screenshot_on_failure') == 'true':
